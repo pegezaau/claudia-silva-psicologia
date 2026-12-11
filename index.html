@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dra. Cláudia Isabel Silva | Psicologia Clínica nas Caldas das Taipas</title>
+<meta name="description" content="Dra. Cláudia Isabel Silva, Psicologia Clínica nas Caldas das Taipas, Guimarães. Crianças, jovens e adultos. Marcação pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--cream:#FAF5EC;--sand:#F1E5D4;--terra:#B96A4B;--terra-d:#8F4E33;--plum:#5E4453;--ink:#33272B;--ink-soft:#6E5A60;--line:#E7DAC6;--white:#FFFDF9}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--cream);color:var(--ink);line-height:1.65;font-size:17px}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--terra)}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:600;line-height:1.15;color:var(--ink)}
+h1{font-size:clamp(38px,5.4vw,62px);letter-spacing:-.01em}
+h1 em,h2 em{font-style:italic;color:var(--terra)}
+h2{font-size:clamp(30px,3.8vw,44px);letter-spacing:-.01em}
+h3{font-size:22px}
+.lead{font-size:19px;color:var(--ink-soft);max-width:640px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:#25D366;color:#fff;font-weight:800;font-size:16px;padding:15px 26px;border-radius:999px;text-decoration:none;border:none;cursor:pointer;box-shadow:0 8px 22px rgba(37,211,102,.35)}
+.btn:hover{filter:brightness(.96)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:none;border:1.5px solid var(--line);padding:14px 24px}
+.btn svg{flex:none}
+section{padding:84px 0}
+.sec-head{max-width:680px;margin-bottom:44px}
+.sec-head p{margin-top:14px;color:var(--ink-soft);font-size:18px}
+header{position:sticky;top:0;z-index:50;background:rgba(250,245,236,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:18px;padding-top:14px;padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.mono{width:44px;height:44px;flex:none;border-radius:50%;background:var(--terra);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;font-weight:600;font-size:19px}
+.brand b{font-family:'Fraunces',serif;font-size:19px;display:block;line-height:1.1}
+.brand span{font-size:12px;color:var(--ink-soft);letter-spacing:.04em}
+nav{margin-left:auto;display:flex;gap:26px;font-weight:600;font-size:15px}
+nav a{text-decoration:none;color:var(--ink-soft)}
+nav a:hover{color:var(--ink)}
+.hd .btn{padding:11px 20px;font-size:15px}
+.menu-btn{display:none;margin-left:auto;background:none;border:1.5px solid var(--line);border-radius:999px;padding:9px 16px;font-family:inherit;font-weight:700;font-size:14px;cursor:pointer;color:var(--ink)}
+.hero{padding:72px 0 84px;background:linear-gradient(180deg,var(--cream),var(--sand))}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hero h1{margin:16px 0 20px}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+.hero .note{margin-top:18px;font-size:14px;color:var(--ink-soft)}
+.info-card{background:var(--white);border:1px solid var(--line);border-radius:24px;padding:34px;box-shadow:0 18px 44px rgba(94,68,83,.10)}
+.info-card h3{margin-bottom:18px}
+.info-card ul{list-style:none}
+.info-card li{display:flex;gap:12px;padding:11px 0;border-top:1px solid var(--line);font-size:16px}
+.info-card li:first-child{border-top:none;padding-top:0}
+.info-card .tick{flex:none;width:22px;height:22px;border-radius:50%;background:var(--sand);color:var(--terra-d);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;margin-top:2px}
+.info-card .btn{width:100%;justify-content:center;margin-top:22px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:30px}
+.card h3{margin-bottom:10px}
+.card p{color:var(--ink-soft);font-size:16px}
+.areas{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.area-row{display:grid;grid-template-columns:64px 1fr 1.2fr;gap:24px;align-items:baseline;padding:26px 0;border-top:1px solid var(--line)}
+.area-row:first-of-type{border-top:none}
+.area-num{font-family:'Fraunces',serif;font-size:20px;color:var(--terra);font-weight:600}
+.area-row p{color:var(--ink-soft);font-size:16px}
+.areas .btn{margin-top:36px}
+.sobre-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:center}
+.arch{max-width:400px;margin:0 auto;width:100%;aspect-ratio:3/4;border-radius:200px 200px 24px 24px;background:linear-gradient(165deg,var(--sand),#E4CDB2);border:1px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:32px}
+.arch .big-mono{width:120px;height:120px;border-radius:50%;background:var(--terra);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;font-weight:600;font-size:52px}
+.arch b{font-family:'Fraunces',serif;font-size:26px;line-height:1.2}
+.arch span{font-size:14px;color:var(--ink-soft);letter-spacing:.06em;text-transform:uppercase;font-weight:700}
+.sobre-txt h2{margin:14px 0 18px}
+.sobre-txt p{color:var(--ink-soft);margin-bottom:16px;font-size:17px}
+.checks{list-style:none;margin:22px 0 30px}
+.checks li{display:flex;gap:12px;padding:8px 0;font-weight:600}
+.checks .tick{flex:none;width:22px;height:22px;border-radius:50%;background:var(--sand);color:var(--terra-d);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;margin-top:3px}
+.difs{background:var(--plum);color:#F5EBEF}
+.difs h2{color:#FFF9F2}
+.difs .eyebrow{color:#E8B48F}
+.difs .sec-head p{color:#D9C6CF}
+.difs .card{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.16)}
+.difs .card h3{color:#FFF9F2}
+.difs .card p{color:#D9C6CF}
+.cta-final{text-align:center}
+.cta-final h2{max-width:720px;margin:14px auto 18px}
+.cta-final p{color:var(--ink-soft);max-width:560px;margin:0 auto 32px;font-size:18px}
+.contactos{background:var(--white);border-top:1px solid var(--line)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.contact-list{list-style:none;margin-top:26px}
+.contact-list li{padding:14px 0;border-top:1px solid var(--line)}
+.contact-list li:first-child{border-top:none;padding-top:0}
+.contact-list b{display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--terra);margin-bottom:3px}
+.contact-list a{font-weight:700;text-decoration:none}
+.contact-list a:hover{text-decoration:underline}
+form{background:var(--cream);border:1px solid var(--line);border-radius:24px;padding:32px}
+form h3{margin-bottom:8px}
+form p{color:var(--ink-soft);font-size:15px;margin-bottom:20px}
+label{display:block;font-weight:700;font-size:14px;margin:16px 0 6px}
+input,select,textarea{width:100%;font-family:inherit;font-size:16px;padding:13px 16px;border:1.5px solid var(--line);border-radius:14px;background:var(--white);color:var(--ink)}
+textarea{resize:vertical;min-height:96px}
+form .btn{width:100%;justify-content:center;margin-top:24px}
+footer{padding:36px 0;border-top:1px solid var(--line);font-size:14px;color:var(--ink-soft)}
+.foot{display:flex;gap:18px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 26px rgba(37,211,102,.45)}
+@media(max-width:900px){
+  .hero-grid,.sobre-grid,.contact-grid{grid-template-columns:1fr;gap:40px}
+  .cards{grid-template-columns:1fr}
+  .area-row{grid-template-columns:44px 1fr}
+  .area-row p{grid-column:2}
+  section{padding:60px 0}
+  nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--cream);flex-direction:column;gap:0;padding:8px 24px 18px;border-bottom:1px solid var(--line)}
+  nav.open{display:flex}
+  nav a{padding:12px 0;border-top:1px solid var(--line)}
+  .menu-btn{display:block}
+  .hd .btn{display:none}
+  .brand b{font-size:16px;white-space:normal}
+  .brand span{font-size:11px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hd">
+    <a class="brand" href="#inicio">
+      <span class="mono">CS</span>
+      <span><b>Dra. Cláudia Isabel Silva</b><span>Psicologia Clínica · Caldas das Taipas</span></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">☰ Menu</button>
+    <nav id="mainNav">
+      <a href="#areas">Áreas de acompanhamento</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contactos">Contactos</a>
+    </nav>
+    <a class="btn" href="https://wa.me/351913708038?text=Ol%C3%A1%2C%20Dra.%20Cl%C3%A1udia%2C%20tudo%20bem%3F%20Gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </div>
+</header>
+
+<main id="inicio">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Psicologia Clínica · Caldas das Taipas</p>
+        <h1>Cuidar da mente, <em>perto de si</em> e sem complicações.</h1>
+        <p class="lead">Consultório próprio nas Caldas das Taipas, Guimarães, para crianças, jovens e adultos. Um acompanhamento próximo, com custo acessível e marcação simples pelo WhatsApp.</p>
+        <div class="ctas">
+          <a class="btn" href="https://wa.me/351913708038?text=Ol%C3%A1%2C%20Dra.%20Cl%C3%A1udia%2C%20tudo%20bem%3F%20Gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener">Marcar consulta</a>
+          <a class="btn ghost" href="#areas">Ver áreas de acompanhamento</a>
+        </div>
+        <p class="note">Resposta direta da Dra. Cláudia, sem intermediários.</p>
+      </div>
+      <div class="info-card">
+        <h3>Em resumo</h3>
+        <ul>
+          <li><span class="tick">✓</span><span>Crianças, jovens e adultos</span></li>
+          <li><span class="tick">✓</span><span>Ansiedade, depressão, burnout e luto</span></li>
+          <li><span class="tick">✓</span><span>Consultório próprio nas Caldas das Taipas</span></li>
+          <li><span class="tick">✓</span><span>Custo acessível, pensado para a comunidade</span></li>
+        </ul>
+        <a class="btn" href="https://wa.me/351913708038?text=Ol%C3%A1%2C%20Dra.%20Cl%C3%A1udia%2C%20tudo%20bem%3F%20Gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener">Fale com a Dra. Cláudia no WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Reconhece algum destes sinais?</p>
+        <h2>Há fases em que pedir ajuda <em>faz toda a diferença.</em></h2>
+        <p>Não é preciso esperar que o mal estar cresça. Quanto mais cedo se fala, mais simples costuma ser o caminho.</p>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <h3>Preocupação que não desliga</h3>
+          <p>A cabeça sempre a mil, o sono leve e o corpo em tensão. A ansiedade tratada a tempo devolve calma ao dia a dia.</p>
+        </div>
+        <div class="card">
+          <h3>Tristeza que se arrasta</h3>
+          <p>Falta de vontade, cansaço constante e perda de interesse pelo que antes dava prazer merecem atenção e escuta.</p>
+        </div>
+        <div class="card">
+          <h3>Exaustão e perdas</h3>
+          <p>O burnout e o luto pedem tempo, mas não têm de ser atravessados em silêncio nem sozinho.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="areas" id="areas">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Áreas de acompanhamento</p>
+        <h2>Em que posso ajudar.</h2>
+        <p>Acompanhamento psicológico para diferentes idades e momentos de vida, no consultório das Caldas das Taipas.</p>
+      </div>
+      <div class="area-row">
+        <span class="area-num">01</span>
+        <h3>Crianças e jovens</h3>
+        <p>Um espaço seguro para crescer com equilíbrio emocional, com atenção às emoções, ao comportamento e à vida escolar e familiar.</p>
+      </div>
+      <div class="area-row">
+        <span class="area-num">02</span>
+        <h3>Ansiedade</h3>
+        <p>Aprender a reconhecer os sinais, acalmar o corpo e recuperar o controlo sobre os pensamentos que pesam.</p>
+      </div>
+      <div class="area-row">
+        <span class="area-num">03</span>
+        <h3>Depressão</h3>
+        <p>Acompanhamento próximo para atravessar períodos de tristeza profunda e reencontrar energia e sentido.</p>
+      </div>
+      <div class="area-row">
+        <span class="area-num">04</span>
+        <h3>Burnout</h3>
+        <p>Para quem chegou ao limite do cansaço profissional e precisa de parar, reorganizar e recuperar.</p>
+      </div>
+      <div class="area-row">
+        <span class="area-num">05</span>
+        <h3>Luto</h3>
+        <p>Escuta e apoio no processo de perda, ao ritmo de cada pessoa, sem pressas nem julgamentos.</p>
+      </div>
+      <a class="btn" href="https://wa.me/351913708038?text=Ol%C3%A1%2C%20Dra.%20Cl%C3%A1udia%2C%20tudo%20bem%3F%20Gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener">Marcar consulta no WhatsApp</a>
+    </div>
+  </section>
+
+  <section id="sobre">
+    <div class="wrap sobre-grid">
+      <div class="arch" aria-hidden="true">
+        <span class="big-mono">CS</span>
+        <b>Dra. Cláudia<br>Isabel Silva</b>
+        <span>Psicologia Clínica</span>
+      </div>
+      <div class="sobre-txt">
+        <p class="eyebrow">Sobre</p>
+        <h2>Olá, sou a Dra. Cláudia Isabel Silva.</h2>
+        <p>Sou psicóloga clínica e recebo no meu consultório nas Caldas das Taipas, em Guimarães, crianças, jovens e adultos que procuram cuidar da sua saúde mental com proximidade e sem complicações.</p>
+        <p>Acredito que o acompanhamento psicológico deve estar ao alcance de todos. Por isso, trabalho com um custo acessível e uma marcação simples e direta, para que pedir ajuda seja fácil desde o primeiro contacto.</p>
+        <ul class="checks">
+          <li><span class="tick">✓</span><span>Consultório próprio nas Caldas das Taipas</span></li>
+          <li><span class="tick">✓</span><span>Crianças, jovens e adultos</span></li>
+          <li><span class="tick">✓</span><span>Custo acessível</span></li>
+          <li><span class="tick">✓</span><span>Marcação direta pelo WhatsApp</span></li>
+        </ul>
+        <a class="btn" href="https://wa.me/351913708038?text=Ol%C3%A1%2C%20Dra.%20Cl%C3%A1udia%2C%20tudo%20bem%3F%20Gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener">Falar com a Dra. Cláudia</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="difs">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Porquê aqui</p>
+        <h2>Proximidade, simplicidade e um custo que não afasta.</h2>
+        <p>Um consultório de comunidade, pensado para quem vive nas Taipas e arredores.</p>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <h3>Perto de casa</h3>
+          <p>Consultório próprio na Av. da República, nas Caldas das Taipas, sem deslocações longas até à cidade.</p>
+        </div>
+        <div class="card">
+          <h3>Custo acessível</h3>
+          <p>O acompanhamento psicológico pensado para caber na vida real das famílias da comunidade.</p>
+        </div>
+        <div class="card">
+          <h3>Contacto direto</h3>
+          <p>Marca e fala diretamente com a Dra. Cláudia pelo WhatsApp, sem plataformas nem esperas desnecessárias.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-final">
+    <div class="wrap">
+      <p class="eyebrow">Primeiro passo</p>
+      <h2>Cuidar de si pode começar com <em>uma mensagem.</em></h2>
+      <p>Envie uma mensagem no WhatsApp e combine a sua primeira consulta nas Caldas das Taipas.</p>
+      <a class="btn" href="https://wa.me/351913708038?text=Ol%C3%A1%2C%20Dra.%20Cl%C3%A1udia%2C%20tudo%20bem%3F%20Gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener">Marcar pelo WhatsApp</a>
+    </div>
+  </section>
+
+  <section class="contactos" id="contactos">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="eyebrow">Contactos</p>
+        <h2>Fale com a Dra. Cláudia.</h2>
+        <ul class="contact-list">
+          <li><b>WhatsApp e telemóvel</b><a href="https://wa.me/351913708038?text=Ol%C3%A1%2C%20Dra.%20Cl%C3%A1udia%2C%20tudo%20bem%3F%20Gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener">+351 913 708 038</a></li>
+          <li><b>Email</b><a href="mailto:claudiaisabelmsilva13@gmail.com">claudiaisabelmsilva13@gmail.com</a></li>
+          <li><b>Morada</b>Av. da República, 4805-155 Caldas das Taipas, Guimarães</li>
+          <li><b>Marcação</b>Pelo WhatsApp, com resposta direta da Dra. Cláudia.</li>
+        </ul>
+      </div>
+      <form id="contactForm">
+        <h3>Pedido de marcação</h3>
+        <p>Preencha e envie. A mensagem chega organizada ao WhatsApp da Dra. Cláudia.</p>
+        <label for="nome">O seu nome</label>
+        <input id="nome" type="text" placeholder="Ex.: Maria Santos" autocomplete="name">
+        <label for="assunto">Assunto</label>
+        <select id="assunto">
+          <option>Crianças e jovens</option>
+          <option>Ansiedade</option>
+          <option>Depressão</option>
+          <option>Burnout</option>
+          <option>Luto</option>
+          <option>Outro assunto</option>
+        </select>
+        <label for="mensagem">Mensagem (opcional)</label>
+        <textarea id="mensagem" placeholder="Conte, em poucas palavras, o que procura."></textarea>
+        <button class="btn" type="submit">Enviar pelo WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>Dra. Cláudia Isabel Silva · Psicologia Clínica · Caldas das Taipas</span>
+    <span>Em caso de emergência, ligue 112.</span>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/351913708038?text=Ol%C3%A1%2C%20Dra.%20Cl%C3%A1udia%2C%20tudo%20bem%3F%20Gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>
+</a>
+
+<script>
+document.getElementById('menuBtn').addEventListener('click',function(){
+  document.getElementById('mainNav').classList.toggle('open');
+});
+document.querySelectorAll('#mainNav a').forEach(function(a){
+  a.addEventListener('click',function(){document.getElementById('mainNav').classList.remove('open');});
+});
+document.getElementById('contactForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  var nome=document.getElementById('nome').value.trim();
+  var assunto=document.getElementById('assunto').value;
+  var mensagem=document.getElementById('mensagem').value.trim();
+  var texto='Olá, Dra. Cláudia, tudo bem?';
+  if(nome){texto+=' O meu nome é '+nome+'.';}
+  texto+=' Assunto: '+assunto+'.';
+  if(mensagem){texto+=' '+mensagem;}
+  texto+=' Gostaria de marcar uma consulta.';
+  window.open('https://wa.me/351913708038?text='+encodeURIComponent(texto),'_blank');
+});
+</script>
+
+</body>
+</html>
